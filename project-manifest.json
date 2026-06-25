@@ -13,8 +13,8 @@
     "llm",
     "mvp"
   ],
-  "repoUrl": null,
-  "commitSha": null,
+  "repoUrl": "https://github.com/pkp666/wxzdh",
+  "commitSha": "b8e4c8a7d922b378e4ceb0a226c7b63d4a295832",
   "source": {
     "sourceMarkdownSha256": "dcd32c74e472371ce4abd13d282c45871e9123cb92b11a8e79c2f8daaed0d6e1",
     "sourcePath": "E:\\xinde\\wxzdh",
@@ -60,8 +60,8 @@
   "history": [
     {
       "version": "v1",
-      "commitSha": null,
-      "message": "Initial open-source GitHub snapshot prepared locally"
+      "commitSha": "b8e4c8a7d922b378e4ceb0a226c7b63d4a295832",
+      "message": "Initial open-source GitHub snapshot pushed to GitHub"
     }
   ]
 }

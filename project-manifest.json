@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "projectId": "wxzdh",
+  "version": "v1",
+  "title": "wxzdh WeChat Auto Customer Service MVP",
+  "summary": "A local Windows FastAPI and WeChat GUI automation MVP for supervising one customer-service chat with LLM and optional image-editing support.",
+  "author": null,
+  "tags": [
+    "wechat",
+    "windows",
+    "fastapi",
+    "gui-automation",
+    "llm",
+    "mvp"
+  ],
+  "repoUrl": null,
+  "commitSha": null,
+  "source": {
+    "sourceMarkdownSha256": "dcd32c74e472371ce4abd13d282c45871e9123cb92b11a8e79c2f8daaed0d6e1",
+    "sourcePath": "E:\\xinde\\wxzdh",
+    "includeSourceCode": true
+  },
+  "dependencies": {
+    "direct": [
+      "Windows desktop session with WeChat installed and logged in",
+      "WXZDH_TARGET_CHAT environment variable",
+      "WXZDH_LLM_API_KEY environment variable",
+      "Python 3.11+",
+      "FastAPI",
+      "Uvicorn",
+      "httpx",
+      "Pillow",
+      "pyautogui",
+      "pyperclip",
+      "pywin32",
+      "psutil"
+    ],
+    "indirect": [
+      "Local GPT2 image API at http://127.0.0.1:7865/img2img",
+      "OpenAI-compatible LLM provider",
+      "Stable WeChat desktop UI layout"
+    ]
+  },
+  "files": {
+    "readme": "README.md",
+    "manifest": "project-manifest.json",
+    "docs": [
+      "docs/source.md",
+      "docs/reproduce.md",
+      "docs/troubleshooting.md",
+      "docs/review.md"
+    ],
+    "src": [
+      "app/",
+      "requirements.txt",
+      "run.ps1",
+      "tools/"
+    ]
+  },
+  "history": [
+    {
+      "version": "v1",
+      "commitSha": null,
+      "message": "Initial open-source GitHub snapshot prepared locally"
+    }
+  ]
+}

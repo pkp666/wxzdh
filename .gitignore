@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Runtime data
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.pid
+
+# Local screenshots and generated media
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# Local/editor files
+.env
+.env.*
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Internal working notes
+docs/agent-team/
